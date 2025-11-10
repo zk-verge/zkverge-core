@@ -1,0 +1,42 @@
+{
+  "name": "@zkverge/core",
+  "version": "1.0.0",
+  "description": "ZK-Powered Payment Privacy Hub - Core implementation for stealth multi-chain payments",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "bun test",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\""
+  },
+  "keywords": [
+    "zk",
+    "zero-knowledge",
+    "privacy",
+    "payments",
+    "blockchain",
+    "cross-chain",
+    "x402",
+    "zkverge"
+  ],
+  "author": "ZKVerge Team",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
