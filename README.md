@@ -397,13 +397,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Resources
 
-- [Documentation](docs/gitbook.md)
+- [Documentation](https://zkverge.gitbook.io/documentation/)
 - [Website](https://zkverge.io)
 - [Twitter](https://x.com/ZKVerge)
 
 ## Support
 
-For support, email support@zkverge.com or join our [Discord community](https://discord.gg/zkverge).
+For support, email support@zkverge.io
 
 ---
 
